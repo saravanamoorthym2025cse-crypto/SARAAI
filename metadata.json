@@ -1,0 +1,6 @@
+{
+  "name": "SARA AI",
+  "description": "Futuristic personal AI assistant operating system with voice conversations, task management, smart reminders, memory, and tool automation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
